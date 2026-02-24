@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrea Beauty Bar</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+margin:0;
+font-family:Montserrat,sans-serif;
+background:linear-gradient(#0f0f0f,#050505);
+color:white;
+overflow-x:hidden;
+}
+
+
+/* Header */
+
+
+header{
+text-align:center;
+padding:140px 20px;
+background:radial-gradient(circle,#1c1c1c,#000);
+}
+
+
+header h1{
+font-family:"Playfair Display",serif;
+font-size:60px;
+color:#d4af37;
+animation:fadeIn 2s ease;
+}
+
+
+header p{
+color:#ccc;
+font-size:20px;
+}
+
+
+/* Sections */
+
+
+.section{
+padding:90px 20px;
+text-align:center;
+opacity:0;
+animation:fadeUp 1.5s forwards;
+}
+
+
+.section h2{
+color:#d4af37;
+font-size:38px;
+margin-bottom:40px;
+font-family:"Playfair Display",serif;
+}
+
+
+/* Gallery */
+
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+padding:20px;
+}
+
+
+.gallery img{
+width:100%;
+border-radius:25px;
+transition:0.5s ease;
+box-shadow:0 0 25px rgba(212,175,55,0.3);
+}
+
+
+.gallery img:hover{
+transform:scale(1.07);
+box-shadow:0 0 40px rgba(212,175,55,0.7);
+}
+
+
+/* Buttons */
+
+
+.button{
+display:inline-block;
+padding:16px 40px;
+margin:15px;
+background:#d4af37;
+color:black;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+
+.button:hover{
+background:white;
+transform:translateY(-5px);
+}
+
+
+/* Footer */
+
+
+footer{
+text-align:center;
+padding:25px;
+background:black;
+color:#777;
+}
+
+
+/* Animations */
+
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+<h1>Andrea Beauty Bar</h1>
+<p>Luxury Make up & Nail Studio | Trebinje</p>
+</header>
+
+
+<section class="section">
+<h2>O nama</h2>
+<p>
+Andrea Beauty Bar je premium beauty studio u Trebinju.<br>
+Radimo profesionalni make up, manikir, gel na prirodne nokte,<br>
+izlivanje i korekciju noktiju.
+</p>
+</section>
+
+
+<section class="section">
+<h2>Galerija</h2>
+
+
+<div class="gallery">
+
+
+<img src="https://via.placeholder.com/500x400?text=Beauty+Nails">
+<img src="https://via.placeholder.com/500x400?text=Makeup+Studio">
+<img src="https://via.placeholder.com/500x400?text=Luxury+Nails">
+
+
+</div>
+
+
+</section>
+
+
+<section class="section">
+
+
+<h2>Kontakt & Zakazivanje</h2>
+
+
+<p>📍 Republike Srpske 14 – Body Space</p>
+<p>📱 +387 65 390 212 (Viber & WhatsApp)</p>
+
+
+<a class="button" href="tel:+38765390212">Pozovi odmah</a>
+<a class="button" href="https://wa.me/38765390212">WhatsApp</a>
+<a class="button" href="https://www.instagram.com/andrea_beautybar" target="_blank">Instagram</a>
+
+
+</section>
+
+
+<footer>
+© 2026 Andrea Beauty Bar | Trebinje
+</footer>
+
+
+</body>
+</html>
